@@ -59,7 +59,7 @@
 </header>
 <main id="main" class="page narrow">
 <h1>Informativa sulla privacy</h1>
-<p class="updated">Ultimo aggiornamento: 30 agosto 2026</p>
+<p class="updated">Ultimo aggiornamento: 29 dicembre 2026</p>
 
 <p>BeatSleep non raccoglie i tuoi dati. Non è una promessa su quanto attentamente venga custodito un database: non c'è nessun database, e non c'è nessun server. Niente di quello che registri viene mai inviato allo sviluppatore, e non esiste alcun meccanismo con cui potrebbe esserlo.</p>
 
@@ -67,10 +67,10 @@
 <p>Tutto quello che segue viene letto da HealthKit, sui tuoi dispositivi, e serve solo a far funzionare la sessione e a raccontarti le tue notti:</p>
 <ul>
   <li><strong>La frequenza cardiaca</strong>, sull'Apple&nbsp;Watch mentre una sessione è in corso, per decidere la cadenza della vibrazione e calcolare il riepilogo che vedi al mattino.</li>
-  <li><strong>Le fasi del sonno, la variabilità cardiaca, la frequenza respiratoria, la frequenza cardiaca a riposo, la temperatura del polso e l'ossigeno nel sangue</strong>, sull'iPhone, per mostrarti le tue notti, comprese quelle precedenti all'installazione di BeatSleep, e le ore dopo che una sessione si è chiusa.</li>
+  <li><strong>Le fasi del sonno, la variabilità cardiaca, la frequenza respiratoria, la frequenza cardiaca a riposo, la temperatura del polso, l'ossigeno nel sangue, i disturbi respiratori, la frequenza cardiaca durante la notte e il tempo alla luce naturale</strong>, sull'iPhone, per mostrarti le tue notti, comprese quelle precedenti all'installazione di BeatSleep, e le ore dopo che una sessione si è chiusa.</li>
   <li>Il tuo minimo notturno, una volta sola, per fissare la frequenza più bassa a cui la discesa ti porterà mai, invece di tirare a indovinare un numero al posto tuo.</li>
 </ul>
-<p>I dati di salute non vengono mai usati per la pubblicità, mai venduti, mai condivisi, e mai usati per scopi diversi dal mostrarti la tua notte dentro l'app.</p>
+<p>I dati di salute servono solo a guidare le tue sessioni, a calcolare le tue misure del sonno e a mostrarti le tue notti. Non vengono mai usati per la pubblicità, né venduti né condivisi.</p>
 
 <h2>Cosa scrive BeatSleep</h2>
 <ul>
@@ -78,7 +78,7 @@
 </ul>
 
 <h2>Dove viene conservato</h2>
-<p>Ogni notte registrata da BeatSleep sta in un file dentro il contenitore dell'app sul tuo dispositivo, protetto dalla cifratura dei file di iOS finché il dispositivo è bloccato. I riepiloghi si spostano tra l'Apple&nbsp;Watch e l'iPhone sul collegamento cifrato tra dispositivi di Apple, che non esce mai dalla coppia.</p>
+<p>Ogni notte registrata da BeatSleep sta in un file dentro il contenitore dell'app sul tuo dispositivo, protetto dalla cifratura dei file di iOS fino al primo sblocco dopo un riavvio. Da quel momento possono leggerlo l'app e i suoi widget. I riepiloghi si spostano tra l'Apple&nbsp;Watch e l'iPhone sul collegamento cifrato tra dispositivi di Apple, che non esce mai dalla coppia.</p>
 
 <h2>Sincronizzazione iCloud, facoltativa e spenta di default</h2>
 <p>BeatSleep può portare il tuo storico tra i tuoi dispositivi. È <strong>spenta finché non la accendi tu</strong>, e non è la nostra rete:</p>
@@ -90,8 +90,9 @@
 </ul>
 <p>Il trattamento dei tuoi dati iCloud da parte di Apple è regolato dall'<a href="https://www.apple.com/legal/privacy/">informativa sulla privacy di Apple</a>.</p>
 
-<h2>Abbonamenti</h2>
-<p>BeatSleep Pro è venduto e fatturato da Apple attraverso il tuo account Apple. L'app chiede a StoreKit se questo account Apple ha diritto a Pro, e quella risposta resta sul dispositivo. Non vediamo mai il tuo nome, la tua email, il tuo metodo di pagamento o il tuo account Apple. Apple fornisce allo sviluppatore solo report di vendita anonimi e aggregati, che non possono identificarti.</p>
+<p>Anche con l’interruttore spento, BeatSleep conserva una piccola registrazione nel tuo iCloud: quando sono iniziate le notti gratuite dell’ultima settimana, quando hai usato la settimana gratuita e quali codici hai riscattato. Serve perché i limiti ti seguano da un dispositivo all’altro. Non contiene misure del cuore né del sonno, e lo sviluppatore non può vederla. Resta anche se elimini l’app, e la data della settimana gratuita rimane pure nel portachiavi del dispositivo.</p>
+<h2>Acquisti</h2>
+<p>BeatSleep Pro è venduto e fatturato da Apple attraverso il tuo account Apple. L’app chiede a StoreKit se questo account Apple ha diritto a Pro e condivide la risposta tra l’iPhone e l’orologio. Non vediamo mai il tuo nome, la tua email, il tuo metodo di pagamento o il tuo account Apple. Apple fornisce allo sviluppatore report di vendita; per i vecchi abbonamenti possono contenere un identificatore creato da Apple, che non ci dice chi sei.</p>
 
 <h2>Cosa non viene fatto</h2>
 <ul>
@@ -103,12 +104,12 @@
 
 <h2>Quello che controlli tu</h2>
 <ul>
-  <li><strong>Esportare.</strong> «Esporta le mie notti» scrive tutto quello che BeatSleep ha in un file JSON che puoi tenere o esaminare.</li>
-  <li><strong>Cancellare.</strong> «Cancella tutto» elimina definitivamente tutte le notti registrate, sul dispositivo e in iCloud.</li>
+  <li><strong>Esportare.</strong> «Esporta il mio registro del sonno» crea un rapporto in PDF e un file JSON con il tuo registro. Entrambi contengono dati sulla salute: decidi tu dove conservarli e con chi condividerli.</li>
+  <li><strong>Cancellare.</strong> «Cancella tutto» elimina le notti registrate su questo dispositivo e, dalla versione 1.18, anche in iCloud. Nelle versioni precedenti, disattiva prima «Sincronizza con iCloud»: è ciò che cancella la copia in iCloud.</li>
   <li><strong>Revocare.</strong> Puoi ritirare i permessi di Salute in qualsiasi momento in Impostazioni › Privacy e sicurezza › Salute › BeatSleep.</li>
-  <li><strong>Eliminare l'app.</strong> Eliminare BeatSleep cancella tutto quello che aveva salvato. I minuti di mindfulness già scritti in Salute appartengono alla tua app Salute, e si tolgono da lì, se vuoi, da Salute stessa.</li>
+  <li><strong>Eliminare l’app.</strong> Eliminando BeatSleep si cancella ciò che conservava su quel dispositivo. Se la sincronizzazione iCloud è attiva, disattivala prima per cancellare anche quei dati. I minuti di mindfulness già scritti in Salute appartengono alla tua app Salute e si rimuovono da lì, se vuoi.</li>
 </ul>
-<p>Poiché nessun dato personale raggiunge mai lo sviluppatore, non c'è niente che possiamo consegnare, correggere o cancellare su richiesta ai sensi del GDPR: i comandi di esportazione e cancellazione qui sopra sono interamente nelle tue mani, e sono completi.</p>
+<p>Lo sviluppatore non riceve i dati dell’app: i comandi di esportazione e cancellazione qui sopra servono per ottenerli o eliminarli. I messaggi all’assistenza sono un’altra cosa e sono spiegati più sotto.</p>
 
 <h2>Bambini</h2>
 <p>BeatSleep non si rivolge ai bambini e non raccoglie niente da nessuno.</p>
@@ -116,6 +117,11 @@
 <h2>Modifiche</h2>
 <p>Se questa informativa cambia, la data in alto cambia con essa, e le versioni precedenti restano nella cronologia pubblica del repository da cui viene servita questa pagina.</p>
 
+<h2>Titolare, assistenza e i tuoi diritti</h2>
+<p>Il titolare del trattamento è Javier Torres Rubio. Contatto: <a href="mailto:beatsleepf@gmail.com">beatsleepf@gmail.com</a>.</p>
+<p>Se scrivi all’assistenza, il tuo indirizzo e ciò che racconti servono solo per risponderti e risolvere il problema; la base giuridica è il legittimo interesse ad aiutare chi lo chiede. I messaggi si conservano per il tempo necessario e, dopo, solo per quello richiesto dalla legge. La casella usa Gmail, di <a href="https://policies.google.com/privacy/frameworks">Google</a>, che può trattare i dati fuori dall’Unione europea, anche negli Stati Uniti, con le garanzie spiegate in quel link. Non inviare password né dati sulla salute.</p>
+<p>Questo sito è ospitato su GitHub Pages: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> registra l’indirizzo IP dei visitatori per motivi di sicurezza. Il sito non contiene pubblicità né strumenti di analisi.</p>
+<p>Scrivendo a quell’indirizzo puoi chiedere di accedere ai tuoi dati, correggerli, cancellarli o limitarne l’uso e, quando la legge lo prevede, di portarli con te. <strong>Puoi anche opporti</strong>, per motivi legati alla tua situazione, al trattamento basato sul legittimo interesse. Puoi anche presentare reclamo all’autorità per la protezione dei dati del tuo paese; in Spagna, la <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</p>
 <h2>Contatti</h2>
 <p class="mail"><a href="mailto:beatsleepf@gmail.com">beatsleepf@gmail.com</a></p>
 </main>
